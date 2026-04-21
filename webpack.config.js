@@ -9,4 +9,12 @@ export default {
         path: path.resolve(import.meta.dirname, "dist"),
         clean: true,
     },
+    module: {
+        rules: [
+            {
+                test: /\.html$/i,
+                use: ["html-loader"],
+            },
+        ],
+    },
 };

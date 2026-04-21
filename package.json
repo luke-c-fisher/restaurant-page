@@ -18,6 +18,7 @@
   "homepage": "https://github.com/luke-c-fisher/restaurant-page#readme",
   "description": "",
   "devDependencies": {
+    "html-loader": "^5.1.0",
     "webpack": "^5.106.2",
     "webpack-cli": "^7.0.2"
   }
