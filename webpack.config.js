@@ -1,4 +1,5 @@
 import path from "node:path";
+import HtmlWebpackPlugin from "html-webpack-plugin";
 
 
 export default {
@@ -13,6 +14,11 @@ export default {
     devServer: {
         watchFiles: [".src/template.html"],
     },
+    plugins: [
+        new HtmlWebpackPlugin({
+            template: "./src/template.html",
+        }),
+    ],
     module: {
         rules: [
             {
