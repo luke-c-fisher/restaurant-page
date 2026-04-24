@@ -1,4 +1,11 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
 @font-face {
     font-family: "vintage-italian";
     src: 
@@ -9,9 +16,6 @@
 
 
 body {
-   display: flex;
-   flex-direction: column;
-   align-items: center;
    font-family: "vintage-italian";
    
    /* Image properties */
@@ -23,37 +27,39 @@ body {
 }
 
 .directory {
-    width: 500px;
-    margin-top: 50px;
-    padding: 2em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: sticky;
+    justify-items: center;
     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
-    background-color: rgba(250, 235, 215, 0.75);
+    background-color: rgba(241, 219, 190, 0.878);
+}
+
+
+nav button {
+    background: none;
+    border: none;
+    outline: none;
+    border-radius: 2em;
+    font-family: inherit;
+    padding-top: 1em;
+    cursor: pointer;
+    color: #003153;
+    font-size: 1.25em;
+    transition: width 0.5s ease, text-decoration 0.5s ease;
+    text-shadow: 1px 1px 2px rgba(101, 67, 33, 0.3);
+}
+
+nav button:hover {
+    text-decoration: underline #003153;
 }
 
 .title {
     color: #8B1A1A;
-    text-align: center;
+    grid-column: 2;
     font-size: 3.5em;
     padding: 0.5em;
     font-weight: bold;
     letter-spacing: 0.05em;
-    text-shadow: 1px 1px 2px rgba(101, 67, 33, 0.3);
-    
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    padding: 10px;
-}
-
-nav button {
-    flex: 1;
-    border: none;
-    font-size: 1.125em;
-    font-family: inherit;
-    padding: 2em;
-    cursor: pointer;
-    color: #FAEBD7;
-    background-color: #003153;
+    text-shadow: 2px 2px 4px rgba(101, 67, 33, 0.3);
 }
