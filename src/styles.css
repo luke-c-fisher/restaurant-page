@@ -75,8 +75,10 @@ nav button:hover {
     letter-spacing: 0.05em;
     text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.8),
             -1px -1px 4px rgba(255, 255, 255, 0.8);
-    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.4);
 }
+
+
+/* #### CONTENT DIV #### */
 
 .content-background {
     padding: 2em;
@@ -85,7 +87,7 @@ nav button:hover {
     backdrop-filter: blur(5px);
 }
 
-.welcome-txt {
+.large-txt {
     font-size: 3.75em;
     color: #8B1A1A;
     font-weight: bolder;
@@ -94,7 +96,7 @@ nav button:hover {
             -1px -1px 4px rgba(255, 255, 255, 0.8);
 }
 
-.welcome-txt-info {
+.reg-txt {
     color: #8B1A1A;
     font-size: 1em;
     text-align: center;
@@ -108,5 +110,5 @@ nav button:hover {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    width: 250px;
+    width: 150px;
 }

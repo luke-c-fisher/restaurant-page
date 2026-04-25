@@ -1,10 +1,30 @@
 import "./styles.css";
-import { loadContent } from "./content.js";
+import { loadContent } from "./home.js";
+import { loadMenu } from "./menu.js";
+import { loadAbout } from "./about.js";
 
-const menuPage = document.getElementsByClassName("menu");
-const aboutPage = document.getElementsByClassName("about")
+const homePage = document.querySelector(".home");
+const menuPage = document.querySelector(".menu");
+const aboutPage = document.querySelector(".about");
+const divContent = document.getElementById("content");
 
-loadContent();
 
-console.log(hello);
+loadContent(divContent);
+
+homePage.addEventListener('click', () => {
+    divContent.innerHTML = '';
+    loadContent(divContent);
+})
+
+menuPage.addEventListener('click', () => {
+    divContent.innerHTML = '';
+    loadMenu(divContent);
+});
+
+aboutPage.addEventListener('click', () => {
+    divContent.innerHTML = '';
+    loadAbout(divContent);
+});
+
+
 
