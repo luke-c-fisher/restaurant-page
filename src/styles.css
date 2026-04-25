@@ -19,7 +19,7 @@ body {
    font-family: "vintage-italian";
    
    /* Image properties */
-    background-image: url('./food-collage.jpg');
+    background-image: url('images/food-collage.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
