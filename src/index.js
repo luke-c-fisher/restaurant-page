@@ -1,6 +1,7 @@
 import "./styles.css";
+import { loadContent } from "./content.js";
 
+loadContent();
 
-console.log('Hello world');
-console.log('Hello world again');
+console.log(hello);
 
