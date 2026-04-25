@@ -29,6 +29,12 @@ body {
     background-attachment: fixed;
 }
 
+header, #content {
+  max-width: 600px;  /* or whatever width you want */
+  margin: 0 auto;
+  text-align: center;
+}
+
 .directory {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -36,7 +42,7 @@ body {
     justify-items: center;
     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
     background-color: rgba(250, 240, 210, 0.5);
-    backdrop-filter: blur(3px);
+    backdrop-filter: blur(5px);
 }
 
 
@@ -73,11 +79,28 @@ nav button:hover {
 }
 
 .content-background {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    padding: 2em;
     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
     background-color: rgba(250, 240, 210, 0.5);
-    backdrop-filter: blur(3px);
+    backdrop-filter: blur(5px);
+}
+
+.welcome-txt {
+    font-size: 3.75em;
+    color: #8B1A1A;
+    font-weight: bolder;
+    letter-spacing: 0.05em;
+    text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.8),
+            -1px -1px 4px rgba(255, 255, 255, 0.8);
+}
+
+.welcome-txt-info {
+    color: #8B1A1A;
+    font-size: 1em;
+    text-align: center;
+    transition: width 0.5s ease, text-decoration 0.5s ease;
+    text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.8),
+            -1px -1px 4px rgba(255, 255, 255, 0.8);
 }
 
 .image-sizing {
@@ -85,6 +108,5 @@ nav button:hover {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    grid-column: 2;
-    width: 200px;
+    width: 250px;
 }
